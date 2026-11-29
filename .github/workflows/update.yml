@@ -58,6 +58,7 @@ jobs:
           npm run grab --- --channels=../channels.xml --output=../public/guide.xml --days=3 --maxConnections=5
           gzip -kf ../public/guide.xml
           cp ../index.html ../public/
+          cp ../*.m3u ../public/
           touch ../public/.nojekyll
 
       - uses: actions/upload-pages-artifact@v3
